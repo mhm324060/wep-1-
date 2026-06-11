@@ -1,0 +1,213 @@
+﻿<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>احجز الآن | بيت بارادايس العقبة</title>
+  <meta name="description" content="أرسل طلب حجز إلى بيت بارادايس العقبة مع اختيار الباقة بالدينار الأردني وتواريخ الوصول والمغادرة وتفاصيل الحيوان الأليف وملاحظات الرعاية الخاصة.">
+  <meta property="og:title" content="احجز الآن | بيت بارادايس العقبة">
+  <meta property="og:description" content="احجز إقامة فاخرة لحيوانك الأليف في العقبة عبر واجهة حجز عربية أنيقة وواضحة.">
+  <meta property="og:type" content="website">
+  <meta property="og:image" content="assets/images/showcase/luxury-dog-suites.jpg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;500;600;700;800&family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = { theme: { extend: { colors: { emeraldBrand: "#10B981", sand: "#0F172A", gold: "#d4af37", charcoal: "#050816" }, fontFamily: { display: ["Cairo", "IBM Plex Sans Arabic", "sans-serif"], body: ["IBM Plex Sans Arabic", "Cairo", "sans-serif"] } } } };
+  </script>
+  <link rel="stylesheet" href="assets/css/app.css">
+</head>
+<body class="luxury-shell site-noise font-body" data-page="book" style="visibility:hidden;">
+  <!-- الهيكل المشترك للموقع يتم حقنه ديناميكيًا عبر app.js -->
+  <div data-site-shell></div>
+  <main>
+    <!-- الواجهة الرئيسية للحجز ومقدمة الصفحة -->
+    <section class="page-banner page-section relative">
+      <div class="hero-media"><img class="hero-asset" src="https://i.pinimg.com/736x/e8/fb/c1/e8fbc19f4c0f1988f39aec61e85c1adf.jpg" alt="مقدمة الحجز في بيت بارادايس مع جناح فاخر" data-en-alt="Pet Paradise booking hero with luxury suite setting" data-ar-alt="مقدمة الحجز في بيت بارادايس مع جناح فاخر" loading="eager" referrerpolicy="no-referrer"></div>
+      <div class="relative z-10 mx-auto max-w-7xl px-4 pb-16 pt-40 sm:px-6 lg:px-8">
+        <span class="eyebrow mb-6" data-en="Elegant, professional booking" data-ar="حجز أنيق واحترافي">Elegant, professional booking</span>
+        <h1 class="font-display text-4xl font-semibold text-white sm:text-5xl lg:text-6xl" data-hero-title data-en="Reserve your pet’s next stay in a few refined steps." data-ar="احجز إقامة حيوانك الأليف القادمة في خطوات راقية وبسيطة.">Reserve your pet’s next stay in a few refined steps.</h1>
+        <p class="mt-6 max-w-3xl text-lg leading-8 text-stone-200" data-hero-subtitle data-en="Share your pet’s routine, package preference, dates, and care notes. We’ll handle the rest with concierge-level attention." data-ar="شارك روتين حيوانك الأليف والباقة المناسبة والتواريخ وملاحظات الرعاية، وسنتولى الباقي بعناية كونسيرج راقية.">Share your pet’s routine, package preference, dates, and care notes. We’ll handle the rest with concierge-level attention.</p>
+      </div>
+    </section>
+
+    <!-- نظرة عامة على الحجز واختيار الباقة والملخص ونموذج الطلب -->
+    <section class="page-section px-4 py-20 sm:px-6 lg:px-8">
+      <div class="mx-auto grid max-w-7xl gap-8 lg:grid-cols-[0.92fr_1.08fr]">
+        <div class="grid gap-6">
+          <article class="contact-card reveal p-7"><h2 class="font-display text-2xl font-semibold text-slate-900" data-en="Booking Promise" data-ar="وعد الحجز">Booking Promise</h2><p class="mt-4 text-sm leading-7 text-slate-600" data-en="Every booking request is reviewed with care details, package fit, and schedule availability in mind." data-ar="يتم مراجعة كل طلب حجز وفق تفاصيل الرعاية وملاءمة الباقة وتوفر المواعيد قبل التأكيد النهائي.">Every booking request is reviewed with care details, package fit, and schedule availability in mind.</p></article>
+          <article class="contact-card reveal p-7"><h2 class="font-display text-2xl font-semibold text-slate-900" data-en="Included Review" data-ar="المراجعة المضمنة">Included Review</h2><p class="mt-4 text-sm leading-7 text-slate-600" data-en="We confirm routines, dietary notes, medication instructions, and social preferences before arrival." data-ar="نراجع الروتين والملاحظات الغذائية وتعليمات الدواء والتفضيلات الاجتماعية قبل الوصول لضمان تجربة أكثر سلاسة.">We confirm routines, dietary notes, medication instructions, and social preferences before arrival.</p></article>
+          <article class="booking-summary reveal p-7">
+            <p class="text-sm uppercase tracking-[0.28em] text-emeraldBrand" data-en="Quick Selection" data-ar="اختيار سريع">Quick Selection</p>
+            <h2 class="mt-3 font-display text-2xl font-semibold text-slate-900" data-en="Choose the stay level before filling out the request." data-ar="اختر مستوى الإقامة قبل تعبئة الطلب">Choose the stay level before filling out the request.</h2>
+            <div class="mt-6 grid gap-3">
+              <button type="button" class="package-pick" data-package-select="daycare">
+                <span class="package-pick-head">
+                  <span>
+                    <span class="package-pick-name block" data-en="Basic Package" data-ar="الباقة الأساسية">Basic Package</span>
+                    <span class="package-pick-note block" data-en="A refined daily stay with calm supervision and polished owner updates." data-ar="إقامة نهارية راقية مع إشراف هادئ وتحديثات واضحة للمالك.">A refined daily stay with calm supervision and polished owner updates.</span>
+                  </span>
+                  <img src="assets/images/icons/package-basic.svg" alt="Basic package icon" data-en-alt="Basic package icon" data-ar-alt="أيقونة الباقة الأساسية" class="package-pick-icon" loading="lazy">
+                </span>
+                <span class="package-pick-price mt-4">
+                  <span class="price package-pick-price-value" data-en="JOD 18" data-ar="18 د.أ">JOD 18</span>
+                  <span class="package-pick-price-note" data-en="per day" data-ar="لليوم">per day</span>
+                </span>
+              </button>
+              <button type="button" class="package-pick" data-package-select="classic">
+                <span class="package-pick-head">
+                  <span>
+                    <span class="package-pick-name block" data-en="Luxury Package" data-ar="الباقة الفاخرة">Luxury Package</span>
+                    <span class="package-pick-note block" data-en="Balanced overnight care with a private suite and elevated hospitality." data-ar="إقامة متوازنة مع جناح خاص ولمسات ضيافة أوضح.">Balanced overnight care with a private suite and elevated hospitality.</span>
+                  </span>
+                  <img src="assets/images/icons/package-luxury.svg" alt="Luxury package icon" data-en-alt="Luxury package icon" data-ar-alt="أيقونة الباقة الفاخرة" class="package-pick-icon" loading="lazy">
+                </span>
+                <span class="package-pick-price mt-4">
+                  <span class="price package-pick-price-value" data-en="JOD 45" data-ar="45 د.أ">JOD 45</span>
+                  <span class="package-pick-price-note" data-en="per night" data-ar="لليلة">per night</span>
+                </span>
+              </button>
+              <button type="button" class="package-pick" data-package-select="premium">
+                <span class="package-pick-head">
+                  <span>
+                    <span class="package-pick-name block" data-en="Royal Package" data-ar="الباقة الملكية">Royal Package</span>
+                    <span class="package-pick-note block" data-en="Our highest tier with spa rituals, suite upgrades, and concierge attention." data-ar="أعلى مستوى لدينا مع سبا وترقية جناح ومتابعة كونسيرج دقيقة.">Our highest tier with spa rituals, suite upgrades, and concierge attention.</span>
+                  </span>
+                  <img src="assets/images/icons/package-royal.svg" alt="Royal package icon" data-en-alt="Royal package icon" data-ar-alt="أيقونة الباقة الملكية" class="package-pick-icon" loading="lazy">
+                </span>
+                <span class="package-pick-price mt-4">
+                  <span class="price package-pick-price-value" data-en="JOD 75" data-ar="75 د.أ">JOD 75</span>
+                  <span class="package-pick-price-note" data-en="per night" data-ar="لليلة">per night</span>
+                </span>
+              </button>
+            </div>
+          </article>
+          <article class="booking-summary reveal p-7">
+            <p class="text-sm uppercase tracking-[0.28em] text-emeraldBrand" data-en="Booking Summary" data-ar="ملخص الحجز">Booking Summary</p>
+            <h2 class="mt-3 font-display text-2xl font-semibold text-slate-900" data-booking-package data-en="Luxury Package" data-ar="الباقة الفاخرة">Luxury Package</h2>
+            <p class="mt-4 text-sm text-slate-600" data-booking-note data-en="Balanced overnight care with a private suite, daily updates, and elevated hospitality." data-ar="إقامة متوازنة مع جناح خاص وتحديثات يومية ولمسات ضيافة أوضح.">Balanced overnight care with a private suite, daily updates, and elevated hospitality.</p>
+            <div class="mt-6 grid gap-4 text-sm text-slate-600">
+              <div class="flex items-center justify-between gap-4"><span data-en="Arrival Date" data-ar="تاريخ الوصول">Arrival Date</span><span class="font-semibold text-slate-900" data-booking-arrival data-en="Select arrival date" data-ar="اختر تاريخ الوصول">Select arrival date</span></div>
+              <div class="flex items-center justify-between gap-4"><span data-en="Stay Length" data-ar="مدة الحجز">Stay Length</span><span class="font-semibold text-slate-900" data-booking-duration data-en="Select arrival and departure dates" data-ar="حدد تاريخي الوصول والمغادرة">Select arrival and departure dates</span></div>
+            </div>
+            <div class="mt-6 border-t border-emerald-900/10 pt-6">
+              <p class="booking-price-label" data-en="Estimated Cost" data-ar="التكلفة التقديرية">Estimated Cost</p>
+              <p class="booking-price mt-2 text-slate-900" data-booking-price data-en="JOD 45" data-ar="45 د.أ">JOD 45</p>
+              <p class="booking-price-meta mt-3" data-booking-price-meta data-en="Base rate: JOD 45 per night" data-ar="السعر الأساسي: 45 د.أ لليلة">Base rate: JOD 45 per night</p>
+            </div>
+            <ul class="booking-summary-list mt-6 text-sm text-slate-600" data-booking-perks>
+              <li data-en="Private overnight suite" data-ar="جناح خاص للمبيت">Private overnight suite</li>
+              <li data-en="Tailored meals and routine" data-ar="وجبات وروتين مخصص">Tailored meals and routine</li>
+              <li data-en="Daily photo update" data-ar="تحديث يومي بالصور">Daily photo update</li>
+            </ul>
+          </article>
+        </div>
+        <div class="section-frame booking-shell reveal rounded-[2rem] p-8 sm:p-10">
+          <div class="booking-form-header">
+            <div class="booking-form-title">
+              <h2 class="font-display text-3xl font-semibold text-slate-900" data-en="Booking Request" data-ar="طلب الحجز">Booking Request</h2>
+              <span>01</span>
+            </div>
+            <p class="booking-form-lead" data-en="Share the owner details, your pet's profile, package choice, and care notes. The form is designed to stay quick, clear, and premium." data-ar="أدخل بيانات المالك وملف الحيوان الأليف والباقة المناسبة وملاحظات الرعاية. صُممت الواجهة لتكون سريعة وواضحة وراقية في كل خطوة.">Share the owner details, your pet's profile, package choice, and care notes. The form is designed to stay quick, clear, and premium.</p>
+          </div>
+          <form class="booking-form-grid" data-booking-form>
+            <!-- بيانات تواصل المالك -->
+            <section class="booking-form-section">
+              <h3 class="booking-section-title" data-en="Owner Details" data-ar="بيانات المالك">Owner Details</h3>
+              <div class="grid gap-5">
+                <div class="field-shell"><label data-en="Owner Name" data-ar="اسم المالك">Owner Name</label><input type="text" name="owner_name" required data-en-placeholder="Your full name" data-ar-placeholder="اسمك الكامل"><p class="error-text"></p></div>
+                <div class="grid gap-5 sm:grid-cols-2">
+                  <div class="field-shell"><label data-en="Email" data-ar="البريد الإلكتروني">Email</label><input type="email" name="email" required data-en-placeholder="name@email.com" data-ar-placeholder="name@email.com"><p class="error-text"></p></div>
+                  <div class="field-shell"><label data-en="Phone Number" data-ar="رقم الهاتف">Phone Number</label><input type="tel" name="phone" required data-en-placeholder="079..." data-ar-placeholder="079..."><p class="error-text"></p></div>
+                </div>
+              </div>
+            </section>
+            <!-- بيانات الحيوان الأليف واختيار الباقة -->
+            <section class="booking-form-section">
+              <h3 class="booking-section-title" data-en="Pet Profile" data-ar="ملف الحيوان الأليف">Pet Profile</h3>
+              <p class="booking-section-note" data-en="The more context you share, the more precisely the team can tailor the stay." data-ar="كلما زادت التفاصيل كان بإمكان الفريق تخصيص الإقامة بشكل أدق.">The more context you share, the more precisely the team can tailor the stay.</p>
+              <div class="grid gap-5 sm:grid-cols-2">
+                <div class="field-shell"><label data-en="Pet Type" data-ar="نوع الحيوان الأليف">Pet Type</label><input type="text" name="dog_breed" required data-en-placeholder="Breed, species, or mix" data-ar-placeholder="النوع أو السلالة"><p class="error-text"></p></div>
+                <div class="field-shell"><label data-en="Package Selection" data-ar="اختيار الباقة">Package Selection</label><select name="package" required><option value="" data-en="Select a package" data-ar="اختر باقة">Select a package</option><option value="daycare" data-en="Basic Package" data-ar="الباقة الأساسية">Basic Package</option><option value="classic" data-en="Luxury Package" data-ar="الباقة الفاخرة">Luxury Package</option><option value="premium" data-en="Royal Package" data-ar="الباقة الملكية">Royal Package</option></select><p class="error-text"></p></div>
+              </div>
+            </section>
+            <!-- تواريخ الإقامة والمخطط السريع -->
+            <section class="booking-form-section">
+              <h3 class="booking-section-title" data-en="Stay Timing" data-ar="توقيت الإقامة">Stay Timing</h3>
+              <div class="grid gap-5 sm:grid-cols-2">
+                <div class="field-shell field-shell--date">
+                  <div class="field-shell-head">
+                    <label data-en="Check-in Date" data-ar="تاريخ الوصول">Check-in Date</label>
+                    <span class="field-shell-chip" data-en="Arrival" data-ar="الوصول">Arrival</span>
+                  </div>
+                  <div class="date-input-shell">
+                    <span class="date-input-icon" aria-hidden="true">
+                      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                        <path d="M8 3v3"></path>
+                        <path d="M16 3v3"></path>
+                        <rect x="4" y="5" width="16" height="15" rx="3"></rect>
+                        <path d="M4 10h16"></path>
+                      </svg>
+                    </span>
+                    <input type="date" name="checkin" required>
+                  </div>
+                  <p class="field-hint" data-en="Choose the planned arrival day. Preferred check-in begins from 2:00 PM." data-ar="اختر يوم الوصول المخطط. يفضل بدء تسجيل الوصول ابتداءً من 2:00 مساءً.">Choose the planned arrival day. Preferred check-in begins from 2:00 PM.</p>
+                  <p class="error-text"></p>
+                </div>
+                <div class="field-shell field-shell--date">
+                  <div class="field-shell-head">
+                    <label data-en="Check-out Date" data-ar="تاريخ المغادرة">Check-out Date</label>
+                    <span class="field-shell-chip" data-en="Departure" data-ar="المغادرة">Departure</span>
+                  </div>
+                  <div class="date-input-shell">
+                    <span class="date-input-icon" aria-hidden="true">
+                      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                        <path d="M8 3v3"></path>
+                        <path d="M16 3v3"></path>
+                        <rect x="4" y="5" width="16" height="15" rx="3"></rect>
+                        <path d="M4 10h16"></path>
+                      </svg>
+                    </span>
+                    <input type="date" name="checkout" required>
+                  </div>
+                  <p class="field-hint" data-en="Select the departure day. Preferred check-out stays smooth before 12:00 PM." data-ar="حدد يوم المغادرة. يفضل أن يكون تسجيل المغادرة بسلاسة قبل 12:00 ظهراً.">Select the departure day. Preferred check-out stays smooth before 12:00 PM.</p>
+                  <p class="error-text"></p>
+                </div>
+              </div>
+              <div class="stay-planner">
+                <div class="stay-planner-head">
+                  <div>
+                    <p class="stay-planner-kicker" data-en="Quick Stay Planner" data-ar="مخطط إقامة سريع">Quick Stay Planner</p>
+                    <p class="stay-planner-copy" data-en="Choose the arrival date, then tap a curated stay length for a faster premium booking flow, or keep the departure fully custom." data-ar="اختر تاريخ الوصول أولاً، ثم اضغط على مدة إقامة منسقة لتجربة حجز أسرع وأكثر فخامة، أو اترك تاريخ المغادرة مخصصاً بالكامل.">Choose the arrival date, then tap a curated stay length for a faster premium booking flow, or keep the departure fully custom.</p>
+                  </div>
+                  <span class="stay-planner-badge" data-en="Flexible" data-ar="مرن">Flexible</span>
+                </div>
+                <div class="stay-preset-grid" data-en-aria="Stay length options" data-ar-aria="خيارات مدة الإقامة" aria-label="خيارات مدة الإقامة">
+                  <button type="button" class="stay-preset" data-stay-preset="1"><span data-en="1 Night" data-ar="ليلة واحدة">1 Night</span></button>
+                  <button type="button" class="stay-preset" data-stay-preset="2"><span data-en="2 Nights" data-ar="ليلتان">2 Nights</span></button>
+                  <button type="button" class="stay-preset" data-stay-preset="3"><span data-en="3 Nights" data-ar="3 ليالٍ">3 Nights</span></button>
+                  <button type="button" class="stay-preset stay-preset--custom" data-stay-preset="custom"><span data-en="Custom Stay" data-ar="إقامة مخصصة">Custom Stay</span></button>
+                </div>
+                <p class="stay-planner-summary" data-stay-plan-summary data-en="Pick an arrival date first, then choose a stay length or set departure manually." data-ar="اختر تاريخ الوصول أولاً، ثم حدد مدة الإقامة أو أدخل تاريخ المغادرة يدوياً.">Pick an arrival date first, then choose a stay length or set departure manually.</p>
+              </div>
+            </section>
+            <!-- ملاحظات الرعاية الخاصة وتفاصيل التسليم والاستلام -->
+            <section class="booking-form-section">
+              <h3 class="booking-section-title" data-en="Care Notes" data-ar="ملاحظات الرعاية">Care Notes</h3>
+              <p class="booking-section-note" data-en="Tell us about feeding, medication, behavior, routines, or anything the team should know before arrival." data-ar="أخبرنا عن التغذية أو الدواء أو السلوك أو الروتين أو أي تفاصيل مهمة قبل الوصول.">Tell us about feeding, medication, behavior, routines, or anything the team should know before arrival.</p>
+              <div class="field-shell"><label data-en="Special Notes" data-ar="ملاحظات خاصة">Special Notes</label><textarea rows="5" name="notes" data-en-placeholder="Feeding routines, medication, behavior notes, or special requests" data-ar-placeholder="روتين التغذية أو الدواء أو الملاحظات السلوكية أو الطلبات الخاصة"></textarea><p class="error-text"></p></div>
+            </section>
+            <button type="submit" class="btn-luxury btn-primary w-full"><span data-en="Submit Booking Request" data-ar="إرسال طلب الحجز">Submit Booking Request</span></button>
+          </form>
+          <div class="success-panel mt-6 rounded-[1.5rem] bg-emeraldBrand/10 text-sm text-slate-700" data-form-success><span class="success-panel-badge">&#10003;</span><div class="success-panel-body"><p class="success-title" data-en="Booking request received" data-ar="تم استلام طلب الحجز">Booking request received</p><p class="success-copy" data-en="Your request has been submitted successfully. The Pet Paradise team will contact you to confirm the final details." data-ar="تم إرسال طلب الحجز بنجاح، وسيتواصل معك فريق بيت بارادايس لتأكيد التفاصيل النهائية.">Your request has been submitted successfully. The Pet Paradise team will contact you to confirm the final details.</p></div></div>
+        </div>
+      </div>
+    </section>
+  </main>
+  <!-- فوتر الموقع المشترك يتم حقنه ديناميكيًا عبر app.js -->
+  <div data-site-footer></div>
+  
+  <script src="assets/js/app.js"></script>
+</body>
+</html>
